@@ -5,7 +5,7 @@ from service.routes import router as routes_router
 
 app = FastAPI(
     title="Route API",
-    version="1.1.8",
+    version="2.0.0",
     description="Route API (Reykjavik)",
 )
 
