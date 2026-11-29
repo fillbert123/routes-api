@@ -86,12 +86,12 @@ def get_route_group(routeGroupId: int, db=Depends(get_db)):
     if routeGroupId == 6:
       if row["route_id"] == 11:
         routeData["loopDirection"] = {
-          "name": "clockwise",
+          "name": "Clockwise",
           "abbr": "CW"
         }
       if row["route_id"] == 12:
         routeData["loopDirection"] = {
-          "name": "anticlockwise",
+          "name": "Anticlockwise",
           "abbr": "ACW"
         }
     grouped[route_group_key]["route"].append(routeData)
